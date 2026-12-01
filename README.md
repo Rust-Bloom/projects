@@ -21,8 +21,9 @@ your-username/
 Each weekly guide tells you which project to build and walks you through submitting it. In short:
 
 1. Fork this repository.
-2. In your fork, add your project inside `your-username/`.
-3. Open a pull request to this repository.
+2. In your fork, click **Add file**, then **Create new file**, and create your folder by typing it into the file name, with a `/` after each folder: `your-username/week-02-temperature/Cargo.toml`. GitHub doesn't allow empty folders, so your folders appear as soon as you save that first file.
+3. Add the rest of your project the same way, for example `src/main.rs` inside your project folder.
+4. Open a pull request to this repository.
 
 ## Rules
 
