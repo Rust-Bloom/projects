@@ -1,0 +1,12 @@
+# Build output
+target/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
